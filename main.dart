@@ -21,7 +21,7 @@ class PracticeLayoutApp extends StatelessWidget
         body: Center(
           child: Container(
             width: 300,
-            padding: const EdgeInsets.all(20),
+            padding: const EdgeInsets.all(16),
             color: Colors.grey.shade200,
             child: Row(
               children: const [
